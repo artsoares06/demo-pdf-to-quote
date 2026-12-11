@@ -1,0 +1,11 @@
+services:
+  pdf-to-quote:
+    build: .
+    container_name: pdf-to-quote
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      # input PDFs and generated sheets, for the CLI (see README)
+      - ${DATA_DIR:-./data}:/data
+    restart: unless-stopped

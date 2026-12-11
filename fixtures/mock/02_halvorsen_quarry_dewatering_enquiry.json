@@ -1,0 +1,167 @@
+{
+  "source": "02_halvorsen_quarry_dewatering_enquiry.pdf",
+  "sha256": "a5a04d691b2b0ba1ffa89521a6403788b17b1d5eee4ccfae5dc97b48c43913a7",
+  "comment": "Expected extraction for this sample, used by mock mode (no API key needed).",
+  "extraction": {
+    "customer_name": {
+      "value": "Halvorsen Aggregates Ltd.",
+      "page": 1,
+      "quote": "Halvorsen Aggregates Ltd.",
+      "confidence": "high",
+      "note": null
+    },
+    "rfq_reference": {
+      "value": "HA-ENQ-0457",
+      "page": 1,
+      "quote": "Enquiry HA-ENQ-0457 - Pit 3 dewatering pump",
+      "confidence": "high",
+      "note": null
+    },
+    "project_name": {
+      "value": "Stonebridge Quarry, Pit 3 dewatering",
+      "page": 1,
+      "quote": "lower bench at our Stonebridge Quarry (Pit 3)",
+      "confidence": "high",
+      "note": null
+    },
+    "quote_due_date": {
+      "value": "2027-02-05",
+      "page": 3,
+      "quote": "Kindly send your quotation by February 5, 2027",
+      "confidence": "high",
+      "note": null
+    },
+    "quantity": {
+      "value": "1",
+      "page": 2,
+      "quote": "We need 1 (one) complete pump unit plus one spare rotating assembly",
+      "confidence": "high",
+      "note": "Plus 1 spare rotating assembly, to be quoted as a separate line item"
+    },
+    "pumped_fluid": {
+      "value": "Sump water with fine sand and rock dust (abrasive)",
+      "page": 1,
+      "quote": "The water carries fine sand and rock dust",
+      "confidence": "medium",
+      "note": "Summarised from the text"
+    },
+    "flow_rate": {
+      "value": "199.9",
+      "page": 1,
+      "quote": "sized the duty point at 880 US gpm",
+      "confidence": "medium",
+      "note": "Converted from 880 US gpm"
+    },
+    "differential_head": {
+      "value": "70.1",
+      "page": 1,
+      "quote": "total dynamic head of 230 ft",
+      "confidence": "medium",
+      "note": "Converted from 230 ft (total dynamic head)"
+    },
+    "fluid_temperature": {
+      "value": "15.6",
+      "page": 1,
+      "quote": "Water temperature stays around 60 °F",
+      "confidence": "medium",
+      "note": "Converted from approx. 60 °F"
+    },
+    "specific_gravity": {
+      "value": "1.15",
+      "page": 1,
+      "quote": "our lab puts the specific gravity of the mixture at 1.15",
+      "confidence": "high",
+      "note": "Mixture with solids"
+    },
+    "npsh_available": {
+      "value": null,
+      "page": null,
+      "quote": null,
+      "confidence": "low",
+      "note": "Not stated in the document"
+    },
+    "pump_type": {
+      "value": "Horizontal end suction slurry pump",
+      "page": 1,
+      "quote": "we want a horizontal end suction slurry pump",
+      "confidence": "high",
+      "note": null
+    },
+    "casing_material": {
+      "value": "High-chrome white iron",
+      "page": 1,
+      "quote": "please offer high-chrome for both the casing and the impeller",
+      "confidence": "high",
+      "note": null
+    },
+    "impeller_material": {
+      "value": "High-chrome white iron",
+      "page": 1,
+      "quote": "please offer high-chrome for both the casing and the impeller",
+      "confidence": "high",
+      "note": null
+    },
+    "shaft_seal": {
+      "value": "Packed gland with clean water flush",
+      "page": 2,
+      "quote": "a packed gland with clean water flush",
+      "confidence": "high",
+      "note": null
+    },
+    "motor_power": {
+      "value": "55.9",
+      "page": 2,
+      "quote": "We expect a motor of about 75 hp",
+      "confidence": "medium",
+      "note": "Converted from approx. 75 hp; customer asks the supplier to confirm the final rating"
+    },
+    "power_supply": {
+      "value": "460 V / 3 ph / 60 Hz",
+      "page": 2,
+      "quote": "Site power is 460 V, 3 phase, 60 Hz",
+      "confidence": "high",
+      "note": null
+    },
+    "motor_enclosure": {
+      "value": "TEFC",
+      "page": 2,
+      "quote": "75 hp, TEFC",
+      "confidence": "medium",
+      "note": "No IP rating given, only TEFC"
+    },
+    "hazardous_area": {
+      "value": null,
+      "page": null,
+      "quote": null,
+      "confidence": "low",
+      "note": "Not stated in the document"
+    },
+    "performance_test": {
+      "value": null,
+      "page": null,
+      "quote": null,
+      "confidence": "low",
+      "note": "Not stated in the document"
+    },
+    "delivery_time": {
+      "value": "On site by week 22 of 2027",
+      "page": 3,
+      "quote": "The pump must be on site no later than week 22 of 2027",
+      "confidence": "medium",
+      "note": "Customer gives a required on-site date, not a lead time; supplier must state lead time"
+    },
+    "warranty": {
+      "value": "12",
+      "page": 3,
+      "quote": "we normally require at least 12 months from start-up",
+      "confidence": "medium",
+      "note": "Minimum required, from start-up; supplier to state its warranty"
+    },
+    "warnings": [
+      "NPSH available is not given and is needed for pump selection: ask the customer.",
+      "Flow, head, temperature and motor power were given in US units and converted to metric.",
+      "A spare rotating assembly is requested as a separate line item.",
+      "Hazardous area classification and performance test requirements are not stated."
+    ]
+  }
+}

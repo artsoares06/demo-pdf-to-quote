@@ -1,0 +1,166 @@
+{
+  "source": "03_kestrel_caustic_transfer_spec_revB.pdf",
+  "sha256": "9818e7bffbf201b85b6c1a8158c882225817606a47a24bca082698420b082ef5",
+  "comment": "Expected extraction for this sample, used by mock mode (no API key needed).",
+  "extraction": {
+    "customer_name": {
+      "value": "Kestrel Specialty Chemicals",
+      "page": 1,
+      "quote": "Kestrel Specialty Chemicals",
+      "confidence": "high",
+      "note": null
+    },
+    "rfq_reference": {
+      "value": "KSC-SPEC-P-210 Rev B",
+      "page": 1,
+      "quote": "Technical Specification KSC-SPEC-P-210 Rev B",
+      "confidence": "high",
+      "note": null
+    },
+    "project_name": {
+      "value": "Unit 2 tank farm - caustic soda transfer",
+      "page": 1,
+      "quote": "Caustic soda transfer pumps - Unit 2 tank farm",
+      "confidence": "high",
+      "note": null
+    },
+    "quote_due_date": {
+      "value": "2027-01-08",
+      "page": 1,
+      "quote": "Bids shall reach Kestrel Procurement no later than 2027-01-08",
+      "confidence": "high",
+      "note": null
+    },
+    "quantity": {
+      "value": "3",
+      "page": 1,
+      "quote": "3 (three) identical end suction process pumps",
+      "confidence": "high",
+      "note": null
+    },
+    "pumped_fluid": {
+      "value": "Sodium hydroxide solution 30%",
+      "page": 1,
+      "quote": "Fluid Sodium hydroxide solution 30%",
+      "confidence": "high",
+      "note": null
+    },
+    "flow_rate": {
+      "value": "60",
+      "page": 3,
+      "quote": "Rated flow increased from 45 m3/h to 60 m3/h",
+      "confidence": "high",
+      "note": "Rev B supersedes the 45 m3/h shown in section 2 (Rev A values)"
+    },
+    "differential_head": {
+      "value": "35",
+      "page": 1,
+      "quote": "Differential head 35 m",
+      "confidence": "high",
+      "note": null
+    },
+    "fluid_temperature": {
+      "value": "50",
+      "page": 1,
+      "quote": "Pumping temperature 50 °C",
+      "confidence": "high",
+      "note": null
+    },
+    "specific_gravity": {
+      "value": "1.33",
+      "page": 1,
+      "quote": "Specific gravity at pumping temperature 1.33",
+      "confidence": "high",
+      "note": null
+    },
+    "npsh_available": {
+      "value": "4.2",
+      "page": 1,
+      "quote": "NPSH available 4.2 m",
+      "confidence": "high",
+      "note": null
+    },
+    "pump_type": {
+      "value": "End suction process pump, ISO 5199",
+      "page": 1,
+      "quote": "identical end suction process pumps to ISO 5199",
+      "confidence": "high",
+      "note": null
+    },
+    "casing_material": {
+      "value": "Stainless steel 1.4408 (CF8M)",
+      "page": 1,
+      "quote": "stainless steel 1.4408 (CF8M) for the casing and impeller",
+      "confidence": "high",
+      "note": null
+    },
+    "impeller_material": {
+      "value": "Stainless steel 1.4408 (CF8M)",
+      "page": 1,
+      "quote": "stainless steel 1.4408 (CF8M) for the casing and impeller",
+      "confidence": "high",
+      "note": null
+    },
+    "shaft_seal": {
+      "value": "Double mechanical seal, API Plan 53A",
+      "page": 1,
+      "quote": "double mechanical seal with API Plan 53A barrier system",
+      "confidence": "high",
+      "note": null
+    },
+    "motor_power": {
+      "value": "15",
+      "page": 2,
+      "quote": "Motors: 15 kW, 400 V, 3 phase, 50 Hz, IP66",
+      "confidence": "high",
+      "note": null
+    },
+    "power_supply": {
+      "value": "400 V / 3 ph / 50 Hz",
+      "page": 2,
+      "quote": "Motors: 15 kW, 400 V, 3 phase, 50 Hz, IP66",
+      "confidence": "high",
+      "note": null
+    },
+    "motor_enclosure": {
+      "value": "IP66, Ex db IIB T3",
+      "page": 2,
+      "quote": "50 Hz, IP66",
+      "confidence": "medium",
+      "note": "IP66 from section 4; Rev B (page 3) adds Ex db IIB T3 motor protection"
+    },
+    "hazardous_area": {
+      "value": "Zone 1, gas group IIB, T3",
+      "page": 3,
+      "quote": "Area classification confirmed as Zone 1, gas group IIB, T3",
+      "confidence": "high",
+      "note": "Section 4 said 'to be confirmed'; confirmed in Rev B"
+    },
+    "performance_test": {
+      "value": "Witnessed performance test and hydrostatic test",
+      "page": 2,
+      "quote": "a witnessed performance test at the manufacturer's works",
+      "confidence": "high",
+      "note": "Customer must be notified 10 working days in advance"
+    },
+    "delivery_time": {
+      "value": "12",
+      "page": 2,
+      "quote": "Required delivery: 12 weeks ex works from purchase order",
+      "confidence": "high",
+      "note": "Ex works, from purchase order"
+    },
+    "warranty": {
+      "value": "18",
+      "page": 2,
+      "quote": "Warranty: 18 months from delivery",
+      "confidence": "high",
+      "note": "From delivery"
+    },
+    "warnings": [
+      "Rev B raises rated flow from 45 to 60 m3/h; the section 2 table still shows the Rev A value.",
+      "Rev B confirms Zone 1, IIB T3: motors must be Ex db IIB T3.",
+      "Witnessed testing: Kestrel must be notified 10 working days in advance."
+    ]
+  }
+}

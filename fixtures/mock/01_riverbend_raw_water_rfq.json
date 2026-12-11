@@ -1,0 +1,162 @@
+{
+  "source": "01_riverbend_raw_water_rfq.pdf",
+  "sha256": "bd2aebc686ace28d5b19ae983ed4f82d5058a422eabe7aff9b5ddea18bfe68ca",
+  "comment": "Expected extraction for this sample, used by mock mode (no API key needed).",
+  "extraction": {
+    "customer_name": {
+      "value": "Riverbend Municipal Water Authority",
+      "page": 1,
+      "quote": "Riverbend Municipal Water Authority",
+      "confidence": "high",
+      "note": null
+    },
+    "rfq_reference": {
+      "value": "RBW-RFQ-2026-014",
+      "page": 1,
+      "quote": "Request for Quotation RBW-RFQ-2026-014",
+      "confidence": "high",
+      "note": null
+    },
+    "project_name": {
+      "value": "Riverbend North Intake - Raw Water Transfer Upgrade",
+      "page": 1,
+      "quote": "Project: Riverbend North Intake - Raw Water Transfer Upgrade",
+      "confidence": "high",
+      "note": null
+    },
+    "quote_due_date": {
+      "value": "2027-01-15",
+      "page": 1,
+      "quote": "Quotations are due by 15 January 2027",
+      "confidence": "high",
+      "note": null
+    },
+    "quantity": {
+      "value": "2",
+      "page": 1,
+      "quote": "Quantity: 2 (two) pump units, one duty and one standby",
+      "confidence": "high",
+      "note": "1 duty + 1 standby, each with motor, baseplate and coupling guard"
+    },
+    "pumped_fluid": {
+      "value": "Raw river water, low solids",
+      "page": 1,
+      "quote": "Pumped fluid Raw river water, low solids",
+      "confidence": "high",
+      "note": null
+    },
+    "flow_rate": {
+      "value": "180",
+      "page": 1,
+      "quote": "Rated flow 180 m3/h",
+      "confidence": "high",
+      "note": null
+    },
+    "differential_head": {
+      "value": "42",
+      "page": 1,
+      "quote": "Rated differential head 42 m",
+      "confidence": "high",
+      "note": null
+    },
+    "fluid_temperature": {
+      "value": "25",
+      "page": 1,
+      "quote": "Fluid temperature (min / max) 5 / 25 °C",
+      "confidence": "high",
+      "note": "Max value; min is 5 °C"
+    },
+    "specific_gravity": {
+      "value": "1.00",
+      "page": 1,
+      "quote": "Specific gravity 1.00",
+      "confidence": "high",
+      "note": null
+    },
+    "npsh_available": {
+      "value": "9.5",
+      "page": 1,
+      "quote": "NPSH available 9.5 m",
+      "confidence": "high",
+      "note": null
+    },
+    "pump_type": {
+      "value": "Horizontal axially split case, double suction",
+      "page": 2,
+      "quote": "Pump type Horizontal axially split case, double suction",
+      "confidence": "high",
+      "note": null
+    },
+    "casing_material": {
+      "value": "Ductile iron EN-GJS-400-15",
+      "page": 2,
+      "quote": "Casing material Ductile iron EN-GJS-400-15",
+      "confidence": "high",
+      "note": null
+    },
+    "impeller_material": {
+      "value": "Bronze CC491K",
+      "page": 2,
+      "quote": "Impeller material Bronze CC491K",
+      "confidence": "high",
+      "note": null
+    },
+    "shaft_seal": {
+      "value": "Single cartridge mechanical seal",
+      "page": 2,
+      "quote": "Shaft sealing Single cartridge mechanical seal",
+      "confidence": "high",
+      "note": null
+    },
+    "motor_power": {
+      "value": "37",
+      "page": 2,
+      "quote": "Motor rated power 37 kW",
+      "confidence": "high",
+      "note": null
+    },
+    "power_supply": {
+      "value": "400 V / 3 ph / 50 Hz",
+      "page": 2,
+      "quote": "Power supply 400 V / 3 ph / 50 Hz",
+      "confidence": "high",
+      "note": null
+    },
+    "motor_enclosure": {
+      "value": "IP55, TEFC",
+      "page": 2,
+      "quote": "Motor enclosure IP55, TEFC",
+      "confidence": "high",
+      "note": null
+    },
+    "hazardous_area": {
+      "value": "Non-hazardous (safe area)",
+      "page": 2,
+      "quote": "Hazardous area classification Non-hazardous (safe area)",
+      "confidence": "high",
+      "note": null
+    },
+    "performance_test": {
+      "value": "Non-witnessed, ISO 9906 grade 2B",
+      "page": 2,
+      "quote": "Performance test Non-witnessed, ISO 9906 grade 2B",
+      "confidence": "high",
+      "note": null
+    },
+    "delivery_time": {
+      "value": "16",
+      "page": 2,
+      "quote": "Delivery time 16 weeks after order",
+      "confidence": "high",
+      "note": "From order"
+    },
+    "warranty": {
+      "value": "24",
+      "page": 2,
+      "quote": "Warranty 24 months from commissioning",
+      "confidence": "high",
+      "note": "From commissioning"
+    },
+    "warnings": []
+  }
+}
